@@ -1,5 +1,7 @@
 # CRIMSON rover · SIH26039
 
+**Team CRIMSON · Team ID 167381 · Problem ID SIH26039**
+
 CRIMSON brings together a physical rover prototype, a ROS 2 navigation simulation and a Blender animation of an underground mine. The animation shows the rover, a drone and relay robots in a tunnel. The prototype video shows the physical build in operation.
 
 [Project overview](https://github.com/praneshmail2024-ux/CRIMSON-SIH26039/releases/download/v1.0/crimson-overview.mp4) · [Prototype demo](https://github.com/praneshmail2024-ux/CRIMSON-SIH26039/releases/download/v1.0/prototype.mov) · [Blender animation](https://github.com/praneshmail2024-ux/CRIMSON-SIH26039/releases/download/v1.0/blender-animation.mp4) · [CAD walkthrough](https://github.com/praneshmail2024-ux/CRIMSON-SIH26039/releases/download/v1.0/cad-walkthrough.mp4)
